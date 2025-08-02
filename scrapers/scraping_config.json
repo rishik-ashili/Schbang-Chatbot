@@ -1,0 +1,93 @@
+{
+    "youtube": {
+      "urls": [
+        "https://www.youtube.com/watch?v=wGTc8E6gnno",
+        "https://www.youtube.com/watch?v=i1BEE9VBVw0",
+        "https://www.youtube.com/watch?v=HF-jYlncpvg",
+        "https://www.youtube.com/watch?v=FS7bns7ga04",
+        "https://www.youtube.com/watch?v=Cgo4JqdID_s",
+        "https://www.youtube.com/shorts/GyjHL-dvfpg",
+        "https://www.youtube.com/shorts/Iq3S3zzk8Wk",
+        "https://www.youtube.com/shorts/oGZOHjI2xgw",
+        "https://www.youtube.com/shorts/gtgqE6O6n7A",
+        "https://www.youtube.com/shorts/Z_1VKBovV08",
+        "https://www.youtube.com/watch?v=3fs-d-LseLk",
+        "https://www.youtube.com/watch?v=oKFzEWYjuUA",
+        "https://www.youtube.com/watch?v=lYTi3FGxDXk",
+        "https://www.youtube.com/watch?v=EdO7r8j6fLs",
+        "https://www.youtube.com/watch?v=FpJeiqmis5A&t=157s",
+        "https://www.youtube.com/watch?v=NWhm98HuXRg",
+        "https://www.youtube.com/watch?v=yZtLEFlh758",
+        "https://www.youtube.com/watch?v=Himam8opdMM",
+        "https://www.youtube.com/watch?v=vvqqkeXV6-M",
+        "https://www.youtube.com/watch?v=kj0WaUmNpx4",
+        "https://www.youtube.com/watch?v=5bCfZ7N6ArI",
+        "https://www.youtube.com/watch?v=MClhk89OUDo",
+        "https://www.youtube.com/watch?v=SDXcVj8LDBM    ",
+        "https://www.youtube.com/watch?v=lRbsV7giWm8",
+        "https://www.youtube.com/shorts/AeV7khpLF-4",
+        "https://www.youtube.com/shorts/7ezFfk-lbLs",
+        "https://www.youtube.com/shorts/mbPoxdro-NE",
+        "https://www.youtube.com/watch?v=BXOdZFcHBy0",
+        "https://www.youtube.com/watch?v=xtN5iI-pMqM",
+        "https://www.youtube.com/watch?v=4Keg2Hy5swQ",
+        "https://www.youtube.com/watch?v=ZlugYsrMmU0",
+        "https://www.youtube.com/watch?v=ToiR0bnnrSc",
+        "https://www.youtube.com/watch?v=oY3UwrnSNGc",
+        "https://www.youtube.com/watch?v=oVj9bcr1GlE",
+        "https://www.youtube.com/shorts/6MG_3KTWw1s",
+        "https://www.youtube.com/shorts/fdvygZBEgaY",
+        "https://www.youtube.com/shorts/WwJmmGlOe1A",
+        "https://www.youtube.com/watch?v=U5Zh6ZP8rPY",
+        "https://www.youtube.com/watch?v=lkdIKToMPmQ",
+        "https://www.youtube.com/watch?v=O4rE_biQ3mQ",
+        "https://www.youtube.com/watch?v=QvSpLJwkPFQ",
+        "https://www.youtube.com/watch?v=SLtGN_r_7rA",
+        "https://www.youtube.com/shorts/J_iEXT5XMiQ",
+        "https://www.youtube.com/watch?v=p-kQuTjDs7Q",
+        "https://www.youtube.com/watch?v=neZ-qGgPewQ",
+        "https://www.youtube.com/watch?v=0s8F6HNntm0",
+        "https://www.youtube.com/watch?v=8yR9jjtBKBA",
+        "https://www.youtube.com/watch?v=hHlW301uRfE",
+        "https://www.youtube.com/watch?v=eyyKALIYehQ",
+        "https://www.youtube.com/watch?v=wjBrrcBCtXo",
+        "https://www.youtube.com/shorts/503C9CJVHSA"
+
+      ],
+      "max_videos": 50,
+      "languages": ["en", "en-US"],
+      "min_transcript_length": 500
+    },
+    "linkedin": {
+      "email": "your_email@example.com",
+      "password": "your_password",
+      "profiles": [
+        "https://www.linkedin.com/in/satyanadella/",
+        "https://www.linkedin.com/in/jeffweiner08/"
+      ],
+      "max_posts_per_profile": 20,
+      "min_engagement": 1,
+      "headless": true
+    },
+    "instagram": {
+      "username": "your_username",
+      "password": "your_password", 
+      "profiles": [
+        "https://www.instagram.com/garyvee/",
+        "https://www.instagram.com/elonmusk/"
+      ],
+      "max_posts_per_profile": 15,
+      "min_caption_length": 30,
+      "headless": true
+    },
+    "output": {
+      "directory": "scraped_data",
+      "timestamp_files": true,
+      "separate_platforms": true
+    },
+    "processing": {
+      "max_workers": 2,
+      "delay_between_profiles": 30,
+      "retry_attempts": 3
+    }
+  }

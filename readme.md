@@ -26,7 +26,9 @@ This discrepancy is purely due to the deployment environment's hardware limitati
 
 **[Link to the Kaggle Training & Inference Notebook](https://www.kaggle.com/code/rishikashili/harshil-chatbot)**
 
-**[Screenshot of Fast Kaggle Inference Placeholder]**
+<img width="1105" height="646" alt="image" src="https://github.com/user-attachments/assets/9f3adc5f-2939-4755-ac02-29de3df001ad" />
+
+<img width="1226" height="642" alt="image" src="https://github.com/user-attachments/assets/cafbdaef-51ba-41e1-907b-8fa240a46aac" />
 
 
 ---

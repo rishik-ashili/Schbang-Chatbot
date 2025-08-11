@@ -4,6 +4,7 @@
 This project is a sophisticated, modern React-based web application that allows users to chat with a fine-tuned AI persona of Harshil Agrawal. The chatbot is powered by a `Meta-Llama-3.1-8B` model, fine-tuned on a custom dataset of Harshil's insights, opinions, and speech patterns. It features real-time fact-checking with the Google Gemini API to mitigate model hallucinations and a clean, aesthetically pleasing user interface.
 
 ### **[▶️ https://chatbot-frontend-rho-ten.vercel.app/]**
+<img width="1258" height="892" alt="image" src="https://github.com/user-attachments/assets/45a44f1e-9ec0-48f4-8911-80e13765ff14" />
 
 ---
 
